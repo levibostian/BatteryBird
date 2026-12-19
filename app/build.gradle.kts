@@ -111,7 +111,7 @@ dependencies {
     implementation("com.fredporciuncula:flow-preferences:1.9.1")
 
     // Kotlin datetime util
-    implementation("org.jetbrains.kotlinx:kotlinx-datetime:0.8.0-0.6.x-compat")
+    implementation("org.jetbrains.kotlinx:kotlinx-datetime:0.9.0-0.6.x-compat")
     coreLibraryDesugaring("com.android.tools:desugar_jdk_libs:2.1.5")
 
     // WorkManager

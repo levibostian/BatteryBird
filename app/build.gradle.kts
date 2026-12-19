@@ -102,7 +102,7 @@ dependencies {
     implementation("androidx.compose.ui:ui-tooling-preview:1.12.1") // Compose: Android Studio Preview support
     debugImplementation("androidx.compose.ui:ui-tooling:1.12.1")
     implementation("androidx.lifecycle:lifecycle-viewmodel-compose:2.11.1") // Compose: Optional - Integration with ViewModels
-    implementation("androidx.activity:activity-compose:1.13.0")
+    implementation("androidx.activity:activity-compose:1.13.1")
     // Compose: UI Tests
     //androidTestImplementation("androidx.compose.ui:ui-test-junit4")
     //debugImplementation("androidx.compose.ui:ui-test-manifest")
